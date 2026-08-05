@@ -1,6 +1,6 @@
 # Simple Calculator Application
 
-A clean, lightweight Python command-line calculator built to perform fundamental arithmetic operations. This project showcases clean code principles, basic error handling, and automated unit testing.
+A clean, lightweight Python command-line calculator built to perform fundamental arithmetic operations. This project showcases clean code principles, basic error handling.
 
 ## Features
 - **Addition**: Sum two numbers instantly.
@@ -11,21 +11,10 @@ A clean, lightweight Python command-line calculator built to perform fundamental
 
 ## How to Run
 
-1. Make sure you have **Python 3.x** installed.
+1. Make sure you have **Python** installed.
 2. Clone this repository or download the files.
 3. Open your terminal, navigate to the project directory, and run:
-   ```bash
-   python calculator.py
-   ```
-
-## Running Tests
-
-This project includes automated unit tests to ensure all mathematical functions work perfectly. To run the test suite, execute the following command:
-
-```bash
-python -m unittest test_calculator.py
-```
+     python calculator.py
 
 ## Technologies Used
-- **Language**: Python 3
-- **Framework**: `unittest` (Built-in Python Testing Framework)
+- **Language**: Python 
