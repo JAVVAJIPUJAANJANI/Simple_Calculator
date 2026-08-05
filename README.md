@@ -14,7 +14,8 @@ A clean, lightweight Python command-line calculator built to perform fundamental
 1. Make sure you have **Python** installed.
 2. Clone this repository or download the files.
 3. Open your terminal, navigate to the project directory, and run:
+   ```bash
      python calculator.py
-
+```
 ## Technologies Used
 - **Language**: Python 
